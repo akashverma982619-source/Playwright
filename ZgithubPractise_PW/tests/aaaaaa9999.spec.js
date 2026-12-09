@@ -7,5 +7,6 @@ test('test', async ({ page }) => {
   await page.getByRole('link', { name: 'Log in' }).click();
 await page.locator('#loginusername').click();await page.locator('#loginusername').click();
   await page.locator('#loginusername').click();
-  await page.locator('#loginusername').click(1111);
+  await page.locator('#loginusername').click(Akash Verma);
+
 });
